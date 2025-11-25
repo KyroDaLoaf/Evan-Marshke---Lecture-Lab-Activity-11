@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Lecture Lab Activity 11 - Evan Marshke</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <h1>Lecture Lab Activity 11</h1>
+      <p class="subtitle">Node.js File System, Streams, Modules &amp; Globals</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <h2>Overview</h2>
+      <p>
+        This project demonstrates basic Node.js concepts including working with the file system,
+        streams, modules, and the global object. The JavaScript files in this folder are intended
+        to be run using Node.js, not in the browser.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>Project Files</h2>
+      <div class="grid">
+        <article class="file-card">
+          <h3><code>files.js</code></h3>
+          <p>
+            Demonstrates reading, writing, creating, and deleting files and folders using
+            Node’s <code>fs</code> module.
+          </p>
+        </article>
+
+        <article class="file-card">
+          <h3><code>streams.js</code></h3>
+          <p>
+            Uses readable and writable streams to move data from one file to another, showing
+            how to handle data chunks efficiently.
+          </p>
+        </article>
+
+        <article class="file-card">
+          <h3><code>global.js</code></h3>
+          <p>
+            Shows how the global object and timers (like <code>setTimeout</code>) work in Node.js.
+          </p>
+        </article>
+
+        <article class="file-card">
+          <h3><code>people.js</code> &amp; <code>modules.js</code></h3>
+          <p>
+            Demonstrates how to export and import modules in Node, and how to use the
+            built-in <code>os</code> module.
+          </p>
+        </article>
+
+        <article class="file-card">
+          <h3><code>docs/</code> folder</h3>
+          <p>
+            Contains the text files (<code>blog.txt</code>, <code>blog2.txt</code>,
+            <code>blog3.txt</code>, <code>blog4.txt</code>) that are used by the Node
+            file/stream examples.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>How to Run the Scripts</h2>
+      <ol class="instructions">
+        <li>Make sure you have <strong>Node.js</strong> installed.</li>
+        <li>Open a terminal in this project folder.</li>
+        <li>Run any of the scripts with:
+          <pre><code>node global.js
+node files.js
+node streams.js
+node modules.js</code></pre>
+        </li>
+        <li>Check the terminal and the <code>docs</code> folder to see the output and file changes.</li>
+      </ol>
+      <p class="note">
+        Note: These scripts use <code>require()</code> and Node’s core modules, so they won’t run
+        directly in the browser console.
+      </p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; Evan Marshke – Lecture Lab Activity 11</p>
+    </div>
+  </footer>
+</body>
+</html>
